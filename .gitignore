@@ -3,6 +3,18 @@ out/
 !**/src/main/**/out/
 !**/src/test/**/out/
 .kotlin
+### IntelliJ IDEA ###
+.idea/
+*.iml
+out/
+!**/src/main/**/out/
+!**/src/test/**/out/
+
+### Java ###
+*.class
+*.jar
+*.log
+hs_err_pid*
 
 ### Eclipse ###
 .apt_generated
