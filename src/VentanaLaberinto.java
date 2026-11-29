@@ -17,7 +17,7 @@ public class VentanaLaberinto extends JFrame implements ActionListener {
     private JButton btnSalir = new JButton("Salir");
 
 
-    private JCheckBox chkAnimar = new JCheckBox("Animar paso a paso");
+    private JCheckBox chkAnimar = new JCheckBox("Animar paso a paso", true);
     private JTextField txtPausa = new JTextField("200", 5);
     private JButton btnSaltar = new JButton("Saltar al final");
 
