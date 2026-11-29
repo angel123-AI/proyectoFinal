@@ -3,11 +3,14 @@ Proyecto Final - Fundamentos de Programación III
 Integrantes 
 -Trujillo Salazar Dana Valeria
 -Lopez Vigil Angel Adriel 
+Fecha de entrega
+28/11/2026
 
-Descripcion 
-Este proyecto consiste en el desarrollo de una aplicación para la generación, representación y resolución de laberintos, 
-utilizando Java, el objetivo es aplicar los conocimientos adquiridos durante la materia de Fundamentos de Programación III
-mediante el desarrollo de una aplicación que permita trabajar con diferentes laberintos
+Responsabilidades
+Trujillo Salazar - lector de archivos,clases del grafo y interfaz gráfica
+Lopez Vigil  - DFS y BFS, Dijkstra, pruebas y README
+
+
 
 Se utilizo 
 -Java
@@ -15,25 +18,5 @@ Se utilizo
 -IntelliJ IDEA 
 -Git y GitHub
 
-Funcionalidades
-Representación gráfica de laberintos
-Lectura de archivos de laberintos en formato TXT
-Resolucion de laberintos de diferentes formas
-Resolucion de laberintos animada
-Interfaz gráfica para interactuar con el programa
+Versión de Java: 11 o superior, probado con Java 21
 
-Estructura del proyecto
-proyectoFinal/
-│
-├── ejemplos/
-│   ├── laberinto_1.txt
-│   ├── laberinto_2.txt
-│   ├── laberinto_3.txt
-│   ├── laberinto_4.txt
-│   └── laberinto_5.txt
-│
-├── src/
-│   └── clases del proyecto
-│
-├── .gitignore
-└── README.md
